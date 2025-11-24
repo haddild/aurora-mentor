@@ -1,0 +1,1 @@
+export default function App(){return <div>Aurora App</div>}
